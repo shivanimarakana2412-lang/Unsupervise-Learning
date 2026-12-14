@@ -288,13 +288,13 @@ Project 1/
 │   └── Mall_Customer.html
 │
 ├── Outputs/
+│   ├── Clustering_Comparison.png
+│   ├── DBSCAN_Clustering.png
+│   ├── EDA_Correlation_Heatmap.png
 │   ├── EDA_Histograms.png
-│   ├── Pairplot.png
-│   ├── Heatmap.png
-│   ├── KMeans.png
 │   ├── Hierarchical.png
-│   ├── DBSCAN.png
-│   └── Comparison.png
+│   ├── KMeans_Clustering.png
+│   └── Pairplot.png
 │
 ├── requirements.txt
 └── README.md
