@@ -1,11 +1,13 @@
 # 🛍️ Mall Customer Segmentation | Unsupervised Machine Learning
 
 **Customer Analytics · Unsupervised Learning · Clustering**
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.14-blue?logo=python" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-1.9.1-F7931E?logo=scikitlearn" />
+  <img src="https://img.shields.io/badge/Project-Customer%20Segmentation-red" />
+  <img src="https://img.shields.io/badge/Status-Completed-success" />
+</p>
 
-![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-orange?logo=scikitlearn)
-![Project](https://img.shields.io/badge/Project-Customer%20Segmentation-red)
-![Status](https://img.shields.io/badge/Status-Completed-success)
 
 ## 📌 Project Overview
 
