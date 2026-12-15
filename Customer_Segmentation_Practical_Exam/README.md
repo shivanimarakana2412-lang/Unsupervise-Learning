@@ -9,6 +9,14 @@
   <img src="https://img.shields.io/badge/Status-Completed-success" />
 </p>
 
+------
+## 🎥 Project Explanation Video
+
+Want to understand how this project works?
+
+[![Project Explanation Video](https://img.shields.io/badge/▶%20Watch%20Project%20Video-video-red?style=for-the-badge&logo=video)](https://drive.google.com/file/d/1rAOwtwvo2IPdS8_GUmHSMw7g4ilOoJWX/view?usp=sharing)
+---
+
 ## 📌 Project Overview
 
 Customer Segmentation is an unsupervised machine learning project that groups customers based on their purchasing behaviour using **RFM Analysis**.

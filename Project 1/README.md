@@ -7,7 +7,13 @@
   <img src="https://img.shields.io/badge/Project-Customer%20Segmentation-red" />
   <img src="https://img.shields.io/badge/Status-Completed-success" />
 </p>
+------
+## 🎥 Project Explanation Video
 
+Want to understand how this project works?
+
+[![Project Explanation Video](https://img.shields.io/badge/▶%20Watch%20Project%20Video-video-red?style=for-the-badge&logo=video)](https://drive.google.com/file/d/1Fl73veoVq5Gat89DumvM280vIdCtwGES/view?usp=sharing)
+---
 
 ## 📌 Project Overview
 
